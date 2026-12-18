@@ -75,6 +75,6 @@ s (modifier)   = 10100011
 q XOR s        = 01010001
 ```
 
-Now we have three ones, that means we now have a fault. BTW Having a lower cube budget doesn't necessarily means that we can't detect the fault, since we are comparing q XOR s, but it does make possibility of having faults unchecked higher.
+Now we have three ones, that means we now have a fault since the count doesn't match up with the fault-free count. BTW Having a lower cube budget doesn't necessarily means that we can't detect the fault, since we are comparing q XOR s, but it does make possibility of having faults unchecked higher.
 
 Notice that we know that there is a fault but we don't know where it is, this is not our job LMAO
