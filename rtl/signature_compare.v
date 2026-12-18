@@ -1,8 +1,8 @@
 module signature_compare #(
     parameter integer M = 2,
     parameter integer COUNT_W = 4,
-    parameter [M-1:0] GOLD_MISR = '0,
-    parameter [COUNT_W-1:0] GOLD_COUNT = '0
+    parameter [M-1:0] GOLD_MISR = 0,
+    parameter [COUNT_W-1:0] GOLD_COUNT = 0
 )(
     input  wire clk,
     input  wire init,

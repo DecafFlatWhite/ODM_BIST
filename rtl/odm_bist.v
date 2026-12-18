@@ -1,22 +1,17 @@
-// Top module
-// 
 module odm_bist #(
-    parameter integer N = 4, // Num. of CUT in
-    parameter integer M = 2, // Num. of CUT out
-    parameter integer TEST_LEN = 15, // Num. of test patterns
-    parameter [N-1:0] IPG_POLY = 'h3, // Input LFSR feedback polynomial mask
-    parameter [N-1:0] IPG_SEED = 'h1, 
-    parameter [M-1:0] MISR_POLY = 'h3, // MISR feedback polynomial mask
-    
-    // For IPG_POLY and MISR_POLY look it up in the table below
-    // https://physics.otago.ac.nz/reports/electronics/ETR2012-1.pdf
+    parameter integer N = 4,
+    parameter integer M = 2,
+    parameter integer TEST_LEN = 15,
+    parameter [N-1:0] IPG_POLY = 3,
+    parameter [N-1:0] IPG_SEED = 1,
+    parameter [M-1:0] MISR_POLY = 3,
     parameter integer ADDR_W = (TEST_LEN > 1) ? $clog2(TEST_LEN) : 1,
     parameter integer COUNT_W = $clog2(TEST_LEN+1),
-    parameter integer P = 0, // Num. of modifier cubes
-    parameter [((P>0)?P:1)*ADDR_W-1:0] MASKS = '0, 
-    parameter [((P>0)?P:1)*ADDR_W-1:0] VALUES = '0, 
-    parameter [M-1:0] GOLD_MISR = '0, // Fault free MISR signature
-    parameter [COUNT_W-1:0] GOLD_COUNT = '0 //Fault free ODM signature
+    parameter integer P = 0,
+    parameter [((P>0)?P:1)*ADDR_W-1:0] MASKS = 0,
+    parameter [((P>0)?P:1)*ADDR_W-1:0] VALUES = 0,
+    parameter [M-1:0] GOLD_MISR = 0,
+    parameter [COUNT_W-1:0] GOLD_COUNT = 0
 )(
     input  wire clk, rst, start,
     output wire [N-1:0] cut_in,

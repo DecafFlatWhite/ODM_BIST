@@ -17,7 +17,8 @@ module bist_controller #(
     localparam [1:0] IDLE = 2'd0,
                      RUN = 2'd1,
                      CHECK = 2'd2;
-    localparam [ADDR_W-1:0] LAST = TEST_LEN - 1;
+    localparam integer LAST_INTEGER = TEST_LEN - 1;
+    localparam [ADDR_W-1:0] LAST = LAST_INTEGER[ADDR_W-1:0];
 
     reg [1:0] state;
 

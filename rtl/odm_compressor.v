@@ -1,4 +1,3 @@
-// Count the number of cycles that s and q is not the same
 module odm_compressor #(
     parameter integer COUNT_W = 4
 )(

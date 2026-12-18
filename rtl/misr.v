@@ -1,8 +1,6 @@
-// Consider the K-Map for a existing Boolean function, 
-
 module misr #(
     parameter integer M = 2,
-    parameter [M-1:0] POLY = 'h3
+    parameter [M-1:0] POLY = 3
 )(
     input  wire clk,
     input  wire init,

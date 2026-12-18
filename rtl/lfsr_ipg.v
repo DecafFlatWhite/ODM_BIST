@@ -1,8 +1,7 @@
-// Basic LFSR
 module lfsr_ipg #(
     parameter integer N = 4,
-    parameter [N-1:0] POLY = 'h3,
-    parameter [N-1:0] SEED = 'h1
+    parameter [N-1:0] POLY = 3,
+    parameter [N-1:0] SEED = 1
 )(
     input  wire clk,
     input  wire init,
