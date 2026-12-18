@@ -1,0 +1,9 @@
+{
+  "benchmark": "c1908",
+  "test_length": 4096,
+  "ipg_polynomial": "0x2001",
+  "misr_polynomial": "0x9",
+  "ipg_seed": "0x1",
+  "cube_budget": 50,
+  "selection_method": "auto"
+}

@@ -1,0 +1,6 @@
+trial,site,stuck_at
+single_sa0_fault,N917,0
+double_sa0_fault,N1488,0
+double_sa0_fault,N1387,0
+double_sa1_fault,N1235,1
+double_sa1_fault,N190,1
