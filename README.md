@@ -7,7 +7,7 @@ TBW
 1. Place the targeted benchmark circuit inside the benchmarks folder
 2. Fill in the config.json, the first two entries are required, The polynomials will be calculated and reflected to the wrapper 
 3. Plan the fault injection site in `fault_plan.csv`. I will cover this later
-4. Create a modelsim project with all of the stuffs in `/rtl`, `/tb`, and the targeted benchmark circuit
+4. Create a modelsim project with all of the stuffs in `/rtl`, `/tb`, and the targeted benchmark circuit. You should see errors if you compile the project, that is because the wrapper is not there, just ignore and do next step.
 5. In modelsim terminal, run `do run_faults.do 50 auto`, the first argument should be the specified `cube_budget` in `config.json`, you can ignore the second argument
 
 ## About `cube_budget` in `config.json`:
